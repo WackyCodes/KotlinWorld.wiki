@@ -1,8 +1,7 @@
-## Hello WackyCodes!
+## Delegation Pattern
 
 Official Documentation [here](https://play.kotlinlang.org/byExample/07_Delegation/01_delegationPattern)
 
-## Delegation Pattern
 Check below code on kotlin Playground [here](https://pl.kotl.in/HjUP9JQ6y)
 
 ```
